@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ashanen.github.io/dailyearth-site/sitemap-index.xml
